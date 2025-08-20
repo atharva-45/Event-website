@@ -1,0 +1,47 @@
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section padding */
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+/* Card hover effect */
+.card:hover {
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  transform: translateY(-3px);
+  transition: 0.3s;
+}
+
+.nav {
+  background-color: aquamarine;
+  color: blanchedalmond;
+  padding: 10px;
+  text-align: center;
+} 
+/* Registration form */
+form#registrationForm {
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Footer Styling */
+footer {
+  background-color: #343a40;
+  color: white;
+}
+
